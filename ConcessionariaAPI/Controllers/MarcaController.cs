@@ -1,4 +1,6 @@
 ﻿using ConcessionariaAPI.Interfaces;
+using ConcessionariaAPI.Models;
+using ConcessionariaAPI.Repositories;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -19,6 +21,17 @@ namespace ConcessionariaAPI.Controllers
         public IActionResult ListaeTodos()
         {
             return Ok(_marcaRepository.ListarTodos());
+        }
+
+
+        // POST -> VERBO DA REQUISIÇÃO
+
+        [HttpPost]
+        public IActionResult Cadastrar(Marca marca)
+        {
+            _marcaRepository.Cadastrar(marca);
+            return Created(); // 201
+
         }
     }
 }

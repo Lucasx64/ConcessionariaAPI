@@ -18,5 +18,21 @@
     "Order": 0,
     "Parameters": [],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ConcessionariaAPI.Controllers.VeiculoController",
+    "Method": "Cadastrar",
+    "RelativePath": "api/Veiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "veiculo",
+        "Type": "ConcessionariaAPI.Models.Veiculo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

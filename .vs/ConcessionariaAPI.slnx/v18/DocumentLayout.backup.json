@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\controllers\\marcacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\controllers\\marcacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\controllers\\veiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\controllers\\veiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\repositories\\veiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\repositories\\veiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\models\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\models\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\models\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\models\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\repositories\\marcarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,14 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\interfaces\\imarcarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\interfaces\\imarcarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\repositories\\veiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\repositories\\veiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\controllers\\veiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|solutionrelative:concessionariaapi\\controllers\\veiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{104CC787-AA77-8494-1C68-695E6FF81AD7}|ConcessionariaAPI\\ConcessionariaAPI.csproj|c:\\users\\84289112587\\source\\repos\\concessionariaapi\\concessionariaapi\\interfaces\\iveiculorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,24 +50,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Models\\Marca.cs",
+              "RelativeDocumentMoniker": "ConcessionariaAPI\\Models\\Marca.cs",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Models\\Marca.cs",
+              "RelativeToolTip": "ConcessionariaAPI\\Models\\Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T00:34:17.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Veiculo.cs",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Models\\Veiculo.cs",
+              "RelativeDocumentMoniker": "ConcessionariaAPI\\Models\\Veiculo.cs",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Models\\Veiculo.cs",
+              "RelativeToolTip": "ConcessionariaAPI\\Models\\Veiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T00:24:45.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MarcaController.cs",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Controllers\\MarcaController.cs",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\Controllers\\MarcaController.cs",
               "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Controllers\\MarcaController.cs",
               "RelativeToolTip": "ConcessionariaAPI\\Controllers\\MarcaController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T22:33:21.86Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T22:33:21.86Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "MarcaRepository.cs",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Repositories\\MarcaRepository.cs",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\Repositories\\MarcaRepository.cs",
@@ -67,63 +98,60 @@
               "RelativeToolTip": "ConcessionariaAPI\\Repositories\\MarcaRepository.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T22:29:09.359Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T22:29:09.359Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "IMarcaRepository.cs",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Interfaces\\IMarcaRepository.cs",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\Interfaces\\IMarcaRepository.cs",
-              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Interfaces\\IMarcaRepository.cs*",
-              "RelativeToolTip": "ConcessionariaAPI\\Interfaces\\IMarcaRepository.cs*",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Interfaces\\IMarcaRepository.cs",
+              "RelativeToolTip": "ConcessionariaAPI\\Interfaces\\IMarcaRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T22:27:32.927Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T22:27:32.927Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Program.cs",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\Program.cs",
               "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Program.cs",
               "RelativeToolTip": "ConcessionariaAPI\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T23:18:01.012Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "VeiculoController.cs",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Controllers\\VeiculoController.cs",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\Controllers\\VeiculoController.cs",
               "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Controllers\\VeiculoController.cs",
               "RelativeToolTip": "ConcessionariaAPI\\Controllers\\VeiculoController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-16T23:31:46.333Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "VeiculoRepository.cs",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Repositories\\VeiculoRepository.cs",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\Repositories\\VeiculoRepository.cs",
               "ToolTip": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Repositories\\VeiculoRepository.cs",
               "RelativeToolTip": "ConcessionariaAPI\\Repositories\\VeiculoRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T23:23:45.382Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T23:23:45.382Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "IVeiculoRepository.cs",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\Interfaces\\IVeiculoRepository.cs",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\Interfaces\\IVeiculoRepository.cs",
@@ -135,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\ConcessionariaAPI\\ConcessionariaAPI\\appsettings.json",
               "RelativeDocumentMoniker": "ConcessionariaAPI\\appsettings.json",

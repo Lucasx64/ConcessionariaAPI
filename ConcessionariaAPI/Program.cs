@@ -20,6 +20,10 @@ builder.Services.AddScoped<IVeiculoRepository, VeiculoRepository>();
 builder.Services.AddScoped<IMarcaRepository, MarcaRepository>();
 
 
+builder.Services.AddControllers(o =>
+    o.SuppressImplicitRequiredAttributeForNonNullableReferenceTypes = true);    // Para quando der erro 400 no Postman.
+
+
 var app = builder.Build();
 
 
