@@ -164,3 +164,8 @@ C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\obj\Debug\
 C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\obj\Debug\net10.0\ref\ConcessionariaAPI.dll
 C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\obj\Debug\net10.0\ConcessionariaAPI.sourcelink.json
+C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\84289112587\source\repos\ConcessionariaAPI\ConcessionariaAPI\obj\Debug\net10.0\ConcessionariaAPI.MvcApplicationPartsAssemblyInfo.cs

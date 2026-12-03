@@ -10,6 +10,9 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 
 
+builder.Services.AddSwaggerGen();
+
+
 builder.Services.AddDbContext<ConcessionariaContext>(options =>
     // Diz que o banco é SQL Server e busca a connection string chamada "Concessionaria"
     // dentro da seção ConnectionStrings do appsettings.json.
@@ -26,6 +29,13 @@ builder.Services.AddControllers(o =>
 
 var app = builder.Build();
 
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+
+    app.UseSwaggerUI();
+}
 
 
 app.UseHttpsRedirection();

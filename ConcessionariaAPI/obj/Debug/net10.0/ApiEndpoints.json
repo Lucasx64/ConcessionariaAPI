@@ -10,6 +10,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "ConcessionariaAPI.Controllers.MarcaController",
+    "Method": "Cadastrar",
+    "RelativePath": "api/Marca",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "marca",
+        "Type": "ConcessionariaAPI.Models.Marca",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ConcessionariaAPI.Controllers.VeiculoController",
     "Method": "ListarTodos",
     "RelativePath": "api/Veiculo",

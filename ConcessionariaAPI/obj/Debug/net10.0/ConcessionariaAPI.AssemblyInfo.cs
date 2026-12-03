@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConcessionariaAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b45a62bb92f4c78d5ede6329b71b852d55195418")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7c7ff0771d3978ccc2a080e875a3f8d42ca8da9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConcessionariaAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConcessionariaAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
